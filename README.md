@@ -30,7 +30,7 @@ Full code: `02_analysis/`
 
 ## Dashboard
 Files: `03_dashboard/`
-- Built in Power BI, with a web version (`index.html`) that works in any browser
+- Built in Power BI.
 - Summary cards: total sales (about £10.0M), 19,774 orders, average order £506, 4,333 customers
 - Filters for country, month and weekday
 
